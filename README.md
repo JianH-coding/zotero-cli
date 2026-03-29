@@ -1,6 +1,10 @@
 # zotero-cli
 
-Read-only CLI for Zotero bibliography management.
+Read-only CLI for Zotero bibliography management. **Close Zotero before using (database lock).** zotero-cli is designed for AI agent to handle references in academic papers with your Zotero local database. It can be used to:
+
+- Check whether the papers in the reference list are in your Zotero local database.
+- Add citations and references for your selected contents.
+- Fill placeholders in the selected contents with data from papers.
 
 ## Installation
 
@@ -11,10 +15,11 @@ pip install -e .
 
 ## Load the skill in Claude Code:
 
-Move the SKILL.md file to your skills directory:
+Copy the skills folder to your directory:
 
-Personal skills: ~/.claude/skills/zotero-cli (available across all your projects)
-Project-specific skills: .claude/skills/zotero-cli in your project root (only for that project)
+User scope: `~/.claude` (available across all your projects)
+
+Project scope: `.claude` in your project root (only for that project)
 
 ## Configuration
 
@@ -78,6 +83,7 @@ zotero-cli search tag "important"
 
 ## Notes
 
+- **Close Zotero before using (database lock)**
 - All output is JSON
 - Read-only - no modifications to Zotero database
-- Close Zotero before using (database lock)
+-
