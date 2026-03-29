@@ -1,0 +1,15 @@
+README.md
+setup.py
+src/zotero_cli/__init__.py
+src/zotero_cli/cli.py
+src/zotero_cli/database.py
+src/zotero_cli/items.py
+src/zotero_cli/library.py
+src/zotero_cli/paths.py
+src/zotero_cli/search.py
+src/zotero_cli.egg-info/PKG-INFO
+src/zotero_cli.egg-info/SOURCES.txt
+src/zotero_cli.egg-info/dependency_links.txt
+src/zotero_cli.egg-info/entry_points.txt
+src/zotero_cli.egg-info/requires.txt
+src/zotero_cli.egg-info/top_level.txt
