@@ -1,6 +1,6 @@
 # zotero-cli
 
-Read-only CLI for Zotero bibliography management.
+Read-only CLI for Zotero bibliography management. Close Zotero before using (database lock).
 
 ## Installation
 
@@ -14,6 +14,7 @@ pip install -e .
 Move the SKILL.md file to your skills directory:
 
 Personal skills: ~/.claude/skills/zotero-cli (available across all your projects)
+
 Project-specific skills: .claude/skills/zotero-cli in your project root (only for that project)
 
 ## Configuration
@@ -21,7 +22,7 @@ Project-specific skills: .claude/skills/zotero-cli in your project root (only fo
 First, set your Zotero data directory:
 
 ```bash
-zotero-cli --set-path "C:\Users\User\Zotero"
+zotero-cli --set-path "C:\Users\<User>\Zotero" (where your zotero.sqlite is located)
 ```
 
 Verify configuration:
