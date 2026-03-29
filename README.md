@@ -26,7 +26,7 @@ Project scope: `.claude` in your project root (only for that project)
 First, set your Zotero data directory:
 
 ```bash
-zotero-cli --set-path "C:\Users\User\Zotero"
+zotero-cli --set-path "C:\Users\<User>\Zotero" (where your zotero.sqlite is located)
 ```
 
 Verify configuration:
@@ -86,4 +86,3 @@ zotero-cli search tag "important"
 - **Close Zotero before using (database lock)**
 - All output is JSON
 - Read-only - no modifications to Zotero database
--
